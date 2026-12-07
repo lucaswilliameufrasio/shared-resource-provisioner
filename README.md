@@ -2,7 +2,7 @@
 
 Independent Go control plane for provisioning shared PostgreSQL, Valkey, and
 NATS resources with per-application and per-environment isolation. The project
-does not depend on Uirapuru and is not a SQL query tool.
+does not depend on any external deployment platform and is not a SQL query tool.
 
 The control plane includes SQLite persistence, grant administration, audit,
 Ciphera secret storage, PostgreSQL/Valkey/NATS drivers, and typed MCP lifecycle
