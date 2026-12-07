@@ -7,7 +7,7 @@
 
 Provisioning generates application credentials, but the AI model must never
 receive those values. The runtime still needs a safe way to consume credentials
-without coupling the tool to Uirapuru.
+without coupling the tool to an external deployment platform.
 
 ## Decision
 
