@@ -5,14 +5,14 @@
 
 ## Context
 
-The shared-resource provisioner must remain a separate product from existing
-deployment platforms and must not become a SQL-query MCP gateway. It needs a narrow, auditable MCP
+The shared-resource provisioner must remain a separate product from Uirapuru
+and must not become a SQL-query MCP gateway. It needs a narrow, auditable MCP
 surface for resource lifecycle operations across PostgreSQL, Valkey, and NATS.
 
 ## Decision
 
 - Implement a standalone Go service in this repository. It has no dependency on
-  external deployment platform APIs, MCP servers, SDKs, or lifecycle.
+  Uirapuru APIs, MCP servers, SDKs, or lifecycle.
 - Support both local MCP stdio and authenticated MCP Streamable HTTP. HTTP uses
   configurable OIDC issuer/audience validation and RFC 9728 Protected Resource
   Metadata discovery; stdio uses an explicitly configured local principal.
@@ -28,8 +28,8 @@ surface for resource lifecycle operations across PostgreSQL, Valkey, and NATS.
 
 ## Alternatives considered
 
-- Extending an existing deployment platform was rejected because this tool must be
-  independently deployable and outlive those platforms' APIs and lifecycles.
+- Extending Uirapuru was rejected because this tool must be independently
+  deployable and outlive Uirapuru's API and lifecycle.
 - Reusing a read-only SQL MCP gateway was rejected because query access is a
   different capability and does not safely provision resources.
 - Generic command/SQL tools were rejected because they make authorization,

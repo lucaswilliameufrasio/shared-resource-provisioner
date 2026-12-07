@@ -1,7 +1,7 @@
 # Contributor guidance
 
-- Keep this repository independent of external deployment platforms; do not call their
-  API, MCP, SDK, or lifecycle.
+- Keep this repository independent of Uirapuru; do not call its API, MCP, SDK,
+  or lifecycle.
 - This is a resource-provisioning control plane, not a SQL query gateway. MCP
   operations must be typed business actions; never expose arbitrary SQL,
   shell, Docker, or provider passthrough tools.
